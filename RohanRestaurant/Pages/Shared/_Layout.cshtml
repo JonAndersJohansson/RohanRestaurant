@@ -1,0 +1,148 @@
+﻿<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - RohanRestaurant</title>
+
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/RohanRestaurant.styles.css" asp-append-version="true" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Unicase:wght@300;400;500;600;700&family=Eagle+Lake&family=IBM+Plex+Sans+JP&family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Oswald:wght@200..700&family=Uncial+Antiqua&display=swap" rel="stylesheet">
+
+
+    @*Fontawesome below*@
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+          integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+    <body>
+    <section class="hero background-hero d-flex flex-column justify-content-center align-items-center">
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-light custom-navbar box-shadow mb-3">
+                <div class="container-fluid justify-content-center">
+
+                    <!-- Vänstra länkar -->
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#nav-menu">Meny</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about-us">Om oss</a>
+                        </li>
+                    </ul>
+
+                    <!-- Loggan -->
+                    <a class="navbar-brand logo">
+                        <img src="~/img/meduseld-logo.png" alt="Restaurangens logga, Meduseld" class="brand-img img-fluid">
+                    </a>
+
+                    <!-- Högra länkar -->
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#findus">Kontakt</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#findus">Hitta hit</a>
+                        </li>
+                    </ul>
+
+                </div>
+            </nav>
+
+        </header>
+
+
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Välkommen till Meduseld</h1>
+                <p class="m-0">&nbsp;</p>
+                <p>
+                    Där elden alltid brinner, mjödet alltid flödar
+                </p>
+                <p>och gemenskapen aldrig falnar.</p>
+
+
+                <p class="m-0">&nbsp;</p>
+
+                <p>
+                    Här i Rohans sal förenas tradition,
+                </p>
+                <p>
+                    smak och saga i varje måltid.
+                </p>
+            </div>
+        </section>
+        </section>
+
+        <div class="container">
+            <main role="main" class="pb-3">
+                @RenderBody()
+            </main>
+        </div>
+
+        <footer class="footer mt-4 pt-4 pb-2">
+            <div class="footer-container ">
+                <div class="footer-logo">
+                    <img src="~/img/meduseld-logo.png" alt="Restaurang Meduseld logotyp" />
+                    <p>"A Feast Worthy of Kings"</p>
+                </div>
+
+                <div class="footer-hours">
+                    <h3>Öppettider</h3>
+                    <p>Mån–Fre: 11.00 – 23.00</p>
+                    <p>Lör–Sön: 12.00 – 00.00</p>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Kontakt</h3>
+                    <p>Rohanvägen 3, Gondor</p>
+                    <p>0123–456 789</p>
+                    <p>contact@meduseld.se</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                © 2025 Meduseld – All Rights Reserved
+            </div>
+        </footer>
+
+
+    <partial name="_ChatterBox" />
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+    <script src="~/js/chatterbox.js" asp-append-version="true"></script>
+
+    <button id="scrollTopBtn" title="Till toppen">
+        ↑
+    </button>
+</body>
+</html>
+
+
+<script>
+    // Visa/dölj knappen vid scroll
+    window.onscroll = function() {
+        const btn = document.getElementById("scrollTopBtn");
+        if (document.body.scrollTop > 400 || document.documentElement.scrollTop > 400) {
+            btn.style.display = "block";
+        } else {
+            btn.style.display = "none";
+        }
+    };
+
+    // Scrolla till toppen vid klick
+    document.getElementById("scrollTopBtn").addEventListener("click", function() {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+</script>

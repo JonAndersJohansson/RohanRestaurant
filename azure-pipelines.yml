@@ -1,0 +1,94 @@
+trigger:
+- master
+
+pool:
+  vmImage: 'windows-latest'
+
+variables:
+  solution: '**/*.sln'
+  buildPlatform: 'Any CPU'
+  buildConfiguration: 'Release'
+
+stages:
+
+# -------------------------
+# Stage 1 - Build
+# -------------------------
+
+- stage: Build
+  displayName: Build
+  jobs:
+  - job: Build
+    steps:
+    - task: NuGetToolInstaller@1
+      displayName: Install NuGet CLI...
+
+    - task: NuGetCommand@2
+      displayName: NuGet restore (nuget.exe)...
+      inputs:
+        restoreSolution: '$(solution)'
+
+    - task: DotNetCoreCLI@2
+      displayName: Build
+      inputs:
+        projects: '**/*.csproj'
+        arguments: '--configuration $(buildConfiguration)'
+        command: 'build'
+
+
+# -------------------------
+# Stage 2 - Publish
+# -------------------------
+
+- stage: Publish
+  displayName: Publish
+  dependsOn: Build
+  condition: succeeded()
+  jobs:
+  - job: Publish
+    steps:
+    - task: DotNetCoreCLI@2
+      displayName: Create Artifact
+      inputs:
+        command: 'publish'
+        publishWebProjects: true
+        arguments: '--configuration $(buildConfiguration) --output $(Build.ArtifactStagingDirectory)'
+
+    - task: PublishBuildArtifacts@1
+      displayName: Publish Artifact
+      inputs:
+        PathtoPublish: '$(Build.ArtifactStagingDirectory)'
+        ArtifactName: 'drop'
+        publishLocation: 'Container'
+
+# -------------------------
+# Stage 3 - Deploy
+# -------------------------
+
+- stage: Deploy
+  displayName: Deploy
+  dependsOn: Publish
+  condition: succeeded()
+  jobs:
+  - job: Deploy
+    steps:
+    # Hämta artefakten till "Build.ArtifactStagingDirectory"
+    - task: DownloadBuildArtifacts@1
+      inputs:
+        buildType: 'current'
+        downloadType: 'single'
+        artifactName: 'drop'
+        downloadPath: '$(Build.ArtifactStagingDirectory)'
+
+    - task: AzureRmWebAppDeployment@5
+      displayName: Deploy WebbApp
+      inputs:
+        ConnectionType: 'AzureRM'
+        azureSubscription: 'Azure-prenumeration 1(02382e10-acca-411c-8b29-5f4856cf8449)'
+        appType: 'webApp'
+        WebAppName: 'MeduseldRestaurant'
+        packageForLinux: '$(Build.ArtifactStagingDirectory)/**/*.zip'
+        enableCustomDeployment: true
+        DeploymentType: 'zipDeploy'
+
+# Tänk på att azureSubscription och WebAppName kanske inte kan klippas och klistras. Heter branchen master eller main?

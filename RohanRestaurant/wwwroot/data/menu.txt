@@ -1,0 +1,93 @@
+﻿Meduseld Meny
+
+FRUKOST:
+  Hästkungens gröt (Havregryn kokta i mjölk) – 89 kr
+    Rekommenderad dryck: Värdshusets brygd (örtte med honung från Aldburg)
+    INNEHÅLLER: LAKTOS
+
+  Edoras ägg & fläsk – 115 kr
+    Rekommenderad dryck: Äppelmust från västra fälten
+    INNEHÅLLER: FLÄSKKÖTT, ÄGG
+
+  Markens gåvor – Bröd, färskost, torkad frukt och bär från Rohans ängar – 99 kr
+    Rekommenderad dryck: Barnens mjöd (alkoholfri) – varm äppeljuice med honung
+    INNEHÅLLER: LAKTOS, GLUTEN
+
+  Barnrätt: Små ryttares pannkakor – 75 kr
+    Rekommenderad dryck: Barnens mjöd
+    INNEHÅLLER: LAKTOS, GLUTEN, ÄGG
+
+LUNCH:
+  Sköldbärarens gryta – 159 kr
+    Rekommenderad dryck: Honungsvin från Aldburg
+    INNEHÅLLER: NÖTKÖTT
+
+  Rohanbröd & rökt kött – 145 kr
+    Rekommenderad dryck: Äppelmust från västra fälten
+    INNEHÅLLER: FLÄSKKÖTT, GLUTEN
+
+  Herdens soppa – 129 kr
+    Rekommenderad dryck: Värdshusets brygd
+    INNEHÅLLER: LAKTOS, SELLERI
+
+  Grönängens fat – 119 kr
+    Rekommenderad dryck: Äppelmust från västra fälten
+    INNEHÅLLER: (INGA ANGLIVNA ALLERGENER)
+
+  Barnrätt: Kycklingspett – 95 kr
+    Rekommenderad dryck: Barnens mjöd
+    INNEHÅLLER: KYCKLING
+
+MIDDAG:
+  Kung Théodens festmåltid – Helstekt lamm med honungsrostade rotfrukter och örtsås – 249 kr
+    Rekommenderad dryck: Honungsvin från Aldburg
+    INNEHÅLLER: LAMMKÖTT, HONUNG
+
+  Riddermarkens revben – Revben av fläsk i kryddig ölmarinad, grillade till perfektion – 229 kr
+    Rekommenderad dryck: Honungsvin från Aldburg
+    INNEHÅLLER: FLÄSKKÖTT, ALKOHOL
+
+  Skogarnas fångst – Stekt öring med citron, smör och kornris – 199 kr
+    Rekommenderad dryck: Äppelmust från västra fälten
+    INNEHÅLLER: FISK, LAKTOS, GLUTEN (korn)
+
+  Rohans skymningsbröd – Grovbröd med smör, ost och kryddad chutney – 119 kr
+    Rekommenderad dryck: Värdshusets brygd
+    INNEHÅLLER: LAKTOS, GLUTEN
+
+  Barnrätt: Äventyrsgryta – Mild köttgryta med potatis och morot – 99 kr
+    Rekommenderad dryck: Barnens mjöd (alkoholfri)
+    INNEHÅLLER: NÖTKÖTT
+
+EFTERRÄTTER:
+  Bärpaj från Grönängen – Paj med skogsbär, serverad varm med vaniljgrädde – 89 kr
+    INNEHÅLLER: LAKTOS, GLUTEN, ÄGG
+
+  Honungsbakelse från Aldburg – Mjuka kakor doppade i varm honung och strödda med mandel – 99 kr
+    INNEHÅLLER: NÖTTER (MANDEL), HONUNG, GLUTEN, ÄGG
+
+  Barnens honungskaka – 55 kr
+    INNEHÅLLER: HONUNG, GLUTEN, ÄGG
+
+DRYCKER:
+  Honungsvin från Aldburg – 89 kr / glas
+    INNEHÅLLER: HONUNG, ALKOHOL
+
+  Äppelmust från västra fälten – 49 kr / glas
+    INNEHÅLLER: (INGA ANGLIVNA ALLERGENER)
+
+  Värdshusets brygd – Örtte med lavendel, mynta och honung – 49 kr / glas
+    INNEHÅLLER: HONUNG
+
+  Barnens mjöd (alkoholfri) – 45 kr / glas
+    INNEHÅLLER: HONUNG
+
+
+ÖPPETTIDER:
+  Måndag - Torsdag: 08:00 - 14:00
+  Fredag - Söndag: 08:00 - 23:00
+
+KONTAKT:
+  Besöksadress: Rohanvägen 3, Gondor
+  Telefonnummer: 0123–456 789
+  Epost: contact@meduseld.se

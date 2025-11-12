@@ -1,0 +1,778 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+<section class="index-page">
+    <div id="nav-menu" class="text-center">
+        <div>
+            <nav class="navbar navbar-expand-sm box-shadow mb-3 menu-navbar">
+                <div class="container-fluid justify-content-center">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="#breakfast_anchor">Frukost</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#lunch_anchor">Lunch</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#dinner_anchor">Middag</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#dessert_anchor">Efterrätter</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#drinks_anchor">Drycker</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+    <section id="breakfast_anchor" class="menu-section">
+        <div class="container d-flex flex-column align-items-center text-center">
+            <h2 class="h3 mb-3 text-center">
+                Frukost – <small class="text-lightbrown">Gryningens mål</small>
+            </h2>
+            <h6 class="fst-italic text-center m-3">
+                "Den som delar sitt bröd i dagsljus rider aldrig ensam i skymningen."
+            </h6>
+
+            <div class="row align-items-stretch">
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Hästkungens gröt</span>
+                                <span class="dots"></span>
+                                <span>89:-</span>
+                            </h3>
+                            <p class="mb-1">Mustig havregröt kokad i mjölk med honung, kanel och en klick smör.</p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">En morgonrätt värdig kung Théoden själv. Den sägs ha serverats till ryttarna före långa färder över de dimhöljda slätterna.</p>
+                        </div>
+
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Värdshusets brygd – örtte med honung från Aldburg.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Edoras ägg &amp; fläsk</span>
+                                <span class="dots"></span>
+                                <span>115:-</span>
+                            </h3>
+                            <p class="mb-1">Stekta ägg med rökt sidfläsk, serverat med kornbröd och vispat smör.</p>
+                        </div>
+
+                        <div class="menu-story align-self-center">
+                            <p class="fst-italic">
+                                I värdshusen längs vägarna till Edoras är detta den mest beställda måltiden. Enkel, kraftig och fylld av den doft som väcker varje resande till liv igen.
+                            </p>
+                        </div>
+
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Äppelmust från västra fälten.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row align-items-stretch">
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Markens gåvor</span>
+                                <span class="dots"></span>
+                                <span>99:-</span>
+                            </h3>
+                            <p class="mb-1">Bröd, färskost, torkad frukt och bär från Rohans ängar. </p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">
+                                En hyllning till slätternas rikedom. Serveras på trätallrikar snidade av träd från Entwashs strand. En rätt fylld av tacksamhet för allt som marken ger.
+                            </p>
+                        </div>
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Barnens mjöd (alkoholfri) – varm äppeljuice med honung.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Små ryttares pannkakor</span>
+                                <span class="dots"></span>
+                                <span>89:-</span>
+                            </h3>
+                            <p class="mb-1">Små gyllene pannkakor med bärsylt och en mugg varm mjölk.</p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">
+                                Även små ryttare ska kunna mätta sina små magar, hungriga efter äventyr.
+                                Pannkakor och varm mjölk väntar – en frukost för modiga hjärtan.
+                            </p>
+                        </div>
+
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Barnens mjöd (alkoholfri) – varm äppeljuice med honung.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    @* Lunch *@
+    <section id="lunch_anchor" class="menu-section">
+        <div class="container d-flex flex-column align-items-center text-center">
+            <h2 class="h3 mb-3 text-center">
+                Lunch – <small class="text-lightbrown">Ryttarens rast</small>
+            </h2>
+            <h6 class="fst-italic text-center m-3">
+                “Den som delar sitt bröd i dagsljus rider aldrig ensam i skymningen.”
+            </h6>
+
+            <div class="row align-items-stretch">
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Sköldbärarens gryta</span>
+                                <span class="dots"></span>
+                                <span>159:-</span>
+                            </h3>
+                            <p class="mb-1">Långkok på nötkött, rotfrukter och mörkt öl.</p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">
+                                Det sägs att denna gryta uppfanns av en kvinna som väntade på sin make, en ryttare i kungens tjänst.
+                                Hon lät köttet koka tills han återvände – och så föddes en rätt lika trofast som kärleken själv.
+                            </p>
+                        </div>
+
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0">
+                                <strong>Rekommenderad dryck:</strong>
+                            </p>
+                            <p>Honungsvin från Aldburg.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Rohanbröd & rökt kött</span>
+                                <span class="dots"></span>
+                                <span>145:-</span>
+                            </h3>
+                            <p class="mb-1">Rökt vildsvin, grovbröd och ost från västmarkerna.</p>
+                        </div>
+
+                        <div class="menu-story align-self-center">
+                            <p class="fst-italic">
+                                Ett måltidspaket som följer varje soldat ut i fält. Mjöl, ost och rök möts i en doft av lägereld och järn.
+                            </p>
+                        </div>
+
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Äppelmust från västra fälten.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row align-items-stretch">
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Grönängens fat </span>
+                                <span class="dots"></span>
+                                <span>119:-</span>
+                            </h3>
+                            <p class="mb-1">Sallad med kål, morot, ost och rostade frön.</p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">
+                                Från ängarna där hästar betar kommer denna friska rätt, fylld med solens färger och doften av sommarvind.
+                            </p>
+                        </div>
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Äppelmust från västra fälten.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Kycklingspett med äventyr</span>
+                                <span class="dots"></span>
+                                <span>95:-</span>
+                            </h3>
+                            <p class="mb-1">
+                                Milda kycklingspett med örter, serverade med bröd och äppelbitar.
+                            </p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">
+                                För unga hjältar på färd mot stora bragder. En lunch fylld av mod och lekfullhet.
+                            </p>
+                        </div>
+
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Barnens mjöd (alkoholfri) – varm äppeljuice med honung.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row align-items-stretch">
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Herdens soppa</span>
+                                <span class="dots"></span>
+                                <span>129:-</span>
+                            </h3>
+                            <p class="mb-1">Potatis, purjolök och grädde, serverad med rågbröd.</p>
+                        </div>
+
+                        <div class="menu-story align-self-center">
+                            <p class="fst-italic">
+                                Herdarna vid Rohans gräns bär alltid med sig denna soppa i lergrytor.
+                                Enkel, men med en värmande själ, likt elden vid en kall natt på slätten.
+                            </p>
+                        </div>
+
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Värdshusets brygd – örtte med honung från Aldburg.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Tillbehör</span>
+                                <span class="dots"></span>
+                                <span>69:-/st</span>
+                            </h3>
+                            <p class="mb-1">Välj mellan rostad potatis, kokt potatis, potatismos eller gräddstuvad potatis</p>
+                        </div>
+
+                        <div class="menu-story align-self-center">
+                            <p class="fst-italic">
+                                I Rohans rike serveras potatis som krossad, rostad eller gratinerad –
+                                en enkel gåva från jorden som ger styrka åt varje ryttare på slätten.
+                            </p>
+                        </div>
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="m-0">&nbsp;</p>
+                            <p class="mb-0 fst-italic">“Boil ’em, mash ’em, stick ’em in a stew.”</p>
+                            <p><strong>Samwise Gamgee</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    @*dinner*@
+
+    <section id="dinner_anchor" class="menu-section">
+        <div class="container d-flex flex-column align-items-center text-center">
+            <h2 class="h3 mb-3 text-center">
+                Middag – <small class="text-lightbrown">Fest i Meduseld</small>
+            </h2>
+            <h6 class="fst-italic text-center m-3">
+                “När elden brinner och sången stiger, då är natten ung och hjärtat mätt.”
+            </h6>
+
+            <div class="row align-items-stretch">
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Kung Théodens festmåltid</span>
+                                <span class="dots"></span>
+                                <span>249:-</span>
+                            </h3>
+                            <p class="mb-1">Helstekt lamm med honungsrostade rotfrukter och örtsås.</p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">
+                                Vid stora högtider samlades kungens riddare kring detta mål, ackompanjerade av musik och mjöd. En rätt fylld
+                                av ära, mod och gemenskap.
+                            </p>
+                        </div>
+
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0">
+                                <strong>Rekommenderad dryck:</strong>
+                            </p>
+                            <p>Honungsvin från Aldburg.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Riddermarkens revben</span>
+                                <span class="dots"></span>
+                                <span>229:-</span>
+                            </h3>
+                            <p class="mb-1">Revben i kryddig ölmarinad, grillade till perfektion.</p>
+                        </div>
+
+                        <div class="menu-story align-self-center">
+                            <p class="fst-italic">
+                                När festens sång når sitt crescendo, serveras dessa revben. De ska ätas med händerna och med skratt som ekar i hallen.
+                            </p>
+                        </div>
+
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>
+                                Honungsvin från Aldburg.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row align-items-stretch">
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Skogarnas fångst</span>
+                                <span class="dots"></span>
+                                <span>199:-</span>
+                            </h3>
+                            <p class="mb-1">Stekt öring med citron, smör och kornris.</p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">
+                                Fångad i Rohans klara strömmar och stekt över öppen eld. En stillsam rätt som för tankarna till stilla sjöar i
+                                gryningens dimma.
+                            </p>
+                        </div>
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Äppelmust från västra fälten.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Rohans skymningsbröd</span>
+                                <span class="dots"></span>
+                                <span>119:-</span>
+                            </h3>
+                            <p class="mb-1">
+                                Grovbröd med smör, ost och kryddad chutney.
+                            </p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">
+                                Äts under kvällens sista sånger, när ljuset från facklorna börjar fladdra och vinden viskar genom hallens
+                                väggar.
+                            </p>
+                        </div>
+
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Värdshusets brygd – örtte med honung från Aldburg.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row align-items-stretch">
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Äventyrsgryta</span>
+                                <span class="dots"></span>
+                                <span>99:-</span>
+                            </h3>
+                            <p class="mb-1">
+                                Mild köttgryta med potatis och morot.
+                            </p>
+                        </div>
+
+                        <div class="menu-story align-self-center">
+                            <p class="fst-italic">
+                                Smaken av trygghet för små hjältar som drömt om stora bragder.
+                            </p>
+                        </div>
+
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Barnens mjöd (alkoholfri) – varm äppeljuice med honung.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Extra tillägg</span>
+                                <span class="dots"></span>
+                                <span>129:-/st</span>
+                            </h3>
+                            <p class="mb-1">Lägg till en extra vaktel, fläsklägg eller en kryddig korv till din måltid!</p>
+                        </div>
+
+                        <div class="menu-story align-self-center">
+                            <p class="fst-italic">
+                                För den som rider längre än de flesta.
+                            </p>
+                        </div>
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0 fst-italic">“Just a bit of seasoning. I thought maybe if we was havin’ a roast chicken one night or something…”</p>
+
+                            <p><strong>Samwise Gamgee</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    @*dessert*@
+
+    <section id="dessert_anchor" class="menu-section">
+        <div class="container d-flex flex-column align-items-center text-center">
+            <h2 class="h3 mb-3 text-center">
+                Dessert – <small class="text-lightbrown">Kvällens gåva</small>
+            </h2>
+            <h6 class="fst-italic text-center m-3">
+                “När magen är mätt men hjärtat vill ha mer, finns alltid plats för sötma och sång.”
+            </h6>
+
+            <div class="row align-items-stretch">
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Bärpaj från Grönängen</span>
+                                <span class="dots"></span>
+                                <span>89:-</span>
+                            </h3>
+                            <p class="mb-1">Paj med skogsbär från Grönängen, serverad varm med vaniljgrädde.</p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">En dessert för långa kvällar, när samtalen dröjer kvar och eldens glöd reflekteras i gyllene glas.</p>
+                        </div>
+
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Värdshusets brygd – örtte med honung från Aldburg.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Honungsbakelse från Aldburg</span>
+                                <span class="dots"></span>
+                                <span>99:-</span>
+                            </h3>
+                            <p class="mb-1">Mjuka kakor doppade i varm honung och strödda med mandel.</p>
+                        </div>
+
+                        <div class="menu-story align-self-center">
+                            <p class="fst-italic">
+                                En söt frestelse, ofta serverad vid Théodens fester för de mest hedrade gästerna.
+                            </p>
+                        </div>
+
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Krispig äppelmust - av sötsyrliga äpplen från västra fälten.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row align-items-stretch">
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Barnens honungskaka </span>
+                                <span class="dots"></span>
+                                <span>55:-</span>
+                            </h3>
+                            <p class="mb-1">Liten mjuk kaka med glasyr och bär.</p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">
+                                För unga riddare som orkar en sista bit innan sängen kallar.
+                            </p>
+                        </div>
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Barnens mjöd (alkoholfri) – varm äppeljuice med honung.</p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-6">
+                    <div class="menu-item p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Mordors lavakaka</span>
+                                <span class="dots"></span>
+                                <span>99:-</span>
+                            </h3>
+                            <p class="mb-1">Mörk chokladkaka med rinnande kärna, serverad varm med kall vaniljglass.</p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">
+                                En frestelse så rik att till och med Sauron skulle titta två gånger.
+                            </p>
+                        </div>
+
+                        <div class="menu-recommend-drink align-content-end">
+                            <p class="mb-0"><strong>Rekommenderad dryck:</strong></p>
+                            <p>Barnens mjöd (alkoholfri) – varm äppeljuice med honung.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    @*drinks*@
+
+    <section id="drinks_anchor" class="menu-section">
+        <div class="container d-flex flex-column align-items-center text-center">
+            <h2 class="h3 mb-3 text-center">
+                Drycker – <small class="text-lightbrown">Hjärtats glädje</small>
+            </h2>
+            <h6 class="fst-italic text-center m-3">
+                “Ingen sång klingar klarare än den som sjungs efter ett krus honungsvin.”
+            </h6>
+
+            <div class="row align-items-stretch">
+
+                <div class="col-md-6">
+                    <div class="menu-drinks p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Äppelmust från västra fälten</span>
+                                <span class="dots"></span>
+                                <span>49:-</span>
+                            </h3>
+                            <p class="mb-1">Frisk, gyllene must på solmogna äpplen.</p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">Pressad nära kungens gamla jaktstuga, med smak av sensommar och solsken.</p>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="menu-drinks p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Värdshusets brygd</span>
+                                <span class="dots"></span>
+                                <span>49:-</span>
+                            </h3>
+                            <p class="mb-1">Ett örtte med lavendel, mynta och honung.</p>
+                        </div>
+
+                        <div class="menu-story align-self-center">
+                            <p class="fst-italic">
+                                Serveras rykande hett, som en vänlig hälsning från värdshusets härd.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row align-items-stretch">
+
+                <div class="col-md-6">
+                    <div class="menu-drinks p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Barnens mjöd (alkoholfri)</span>
+                                <span class="dots"></span>
+                                <span>39:-</span>
+                            </h3>
+                            <p class="mb-1">Äppeljuice med honung och kanelstång.</p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">
+                                För de yngsta vid bordet – så de kan skåla med kungar utan att förlora balansen.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="col-md-6">
+                    <div class="menu-drinks p-3 rounded text-center justify-content-between mb-5">
+                        <div>
+                            <h3 class="h5 mb-1 d-flex justify-content-between">
+                                <span>Honungsvin från Aldburg </span>
+                                <span class="dots"></span>
+                                <span>89:-</span>
+                            </h3>
+                            <p class="mb-1">
+                                Lätt sötad mjöd med toner av honung och ek.
+                            </p>
+                        </div>
+
+                        <div class="menu-story">
+                            <p class="fst-italic">
+                                Bryggd av gamla klosterbröder i Aldburg – ett vin som värmer både kropp och själ.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    @* Allergier *@
+    <section class="py-5">
+        <div class="menu-allergies container text-center">
+            <h2 class="h4 mb-3">Allergier & Önskemål</h2>
+
+            <p class="fst-italic mb-4">
+                ”I Riddermarken tar vi alla hjältars magar på allvar. Är du växtätande vandrare, tål du ej mjölkens
+                gåvor, eller bär du andra känsligheter? Fråga Éomer eller Éowyn så hjälper de dig med dina frågor,
+                eller rådfråga värdshusets folk.”
+            </p>
+        </div>
+    </section>
+</section>
+
+<div class="transition-img">
+    <img src="~/img/log-3 (3).png" alt="Bild på en stock" class="log-divider">
+</div>
+
+
+<section class="info-page">
+    @* About us *@
+
+    <section id="about-us" class="text-center py-5">
+
+
+        <div>
+
+            <div class="info-container container">
+                <h2 class="h4 mb-3">Om restaurang Meduseld</h2>
+                <p class="mb-4">
+                    I Rohans hjärta, där vinden dansar över de gyllene fälten står Meduseld, den stora salen för fest och gemenskap.
+                    Här samlas resande, riddare och byfolk vid samma bord för att dela värme, mat och berättelser.
+                    Varje rätt bär en historia, varje dryck en hälsning från slätternas folk.
+                </p>
+
+                <p class="mb-4 fs-2">Välkommen till bords och låt vår hall bli ditt hem för en stund!</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <img src="~/img/people-1.png" alt="Bild på människor som har kul i restaurangen" class="img-fluid">
+                <img src="~/img/drinks-1.png" alt="Bild på mjöd" class="img-fluid">
+                <img src="~/img/drinks-2.png" alt="Bild på honungsvin" class="img-fluid">
+                <img src="~/img/people-2.png" alt="Bild på människor som äter" class="img-fluid">
+            </div>
+
+        </div>
+
+    </section>
+
+    @* Find us *@
+
+    <section id="findus" class="text-center py-5">
+
+        <div class="info-container container">
+            <h2 class="h4 mb-3">Hitta till Oss</h2>
+
+
+            <p class="fst-italic mb-5">
+                “Vägen till Meduseld är aldrig lång för den som söker god mat och gott sällskap.”
+            </p>
+
+
+            <div class="address">
+
+                <div class="info-contact">
+                    <p>Rohanvägen 3, Gondor</p>
+                    <p>0123–456 789</p>
+                    <p>contact@meduseld.se</p>
+                </div>
+
+                <div class="map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3430.2422979279186!2d170.89063277685855!3d-43.54829578300624!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d2c057ec6b30b83%3A0x52a4435f02b6e1a9!2sEdoras%20(Lord%20of%20the%20Rings)!5e1!3m2!1ssv!2sse!4v1762347466344!5m2!1ssv!2sse"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</section>

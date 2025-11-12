@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<!-- _ChatterBox -->
+<aside>
+    <button id="open-chat"
+            title="Öppna chatt"
+            type="button"
+            aria-label="Öppna chatt"
+            aria-controls="myForm"
+            aria-expanded="false"
+            onclick="openForm()">
+        <i class="fa-regular fa-message" aria-hidden="true"></i>
+        <span class="visually-hidden">Öppna chatt</span>
+    </button>
+</aside>
+
+
+<section class="chat-popup" id="myForm"
+     role="dialog"
+     aria-modal="true"
+     aria-label="Chatt med Éomer">
+
+    <div id="chat"
+         class="m-1 overflow-auto"
+         style="max-width:290px; max-height:40vh; scroll-behavior:smooth;"
+         role="log"
+         aria-live="polite"
+         aria-relevant="additions"
+         aria-atomic="false">
+        <!-- meddelanden här -->
+    </div>
+
+    <form id="chatForm" class="form-container" method="post" asp-page="/ChatterBox" asp-page-handler="ChatAsk" asp-antiforgery="true">
+        <div class="d-flex flex-wrap justify-content-between">
+            <img src="~/pics/helmet_small-min.png" id="eomer" alt="" aria-hidden="true" />
+
+            <!-- spinner -->
+            <div id="chatSpinner" class="d-flex align-items-center d-none" aria-live="polite">
+                <div class="spinner-border spinner-border-sm" role="status" aria-hidden="true"></div>
+                <span class="ms-2">Éomer funderar…</span>
+            </div>
+
+            <button type="submit"
+                    title="Stäng"
+                    aria-label="Stäng chatt"
+                    class="btn cancel px-2"
+                    form="closeForm"
+                    onclick="closeForm()">
+                <img src="~/pics/swordscrossed-min.png" id="swordscrossed" alt="" aria-hidden="true" />
+            </button>
+        </div>
+        <div class="input-group">
+            <input type="text"
+                   name="message"
+                   id="messageInput"
+                   class="form-control"
+                   placeholder="Skriv din fråga"
+                   aria-label="Skriv din fråga"
+                   aria-describedby="basic-addon2"
+                   autocomplete="off"
+                   required>
+            <div class="input-group-append">
+                <button type="submit"
+                        title="Skicka"
+                        aria-label="Skicka meddelande"
+                        class="btn btn-send">
+                    <img src="~/pics/horse-min.png" id="sendlogo" alt="" aria-hidden="true" />
+                </button>
+            </div>
+        </div>
+    </form>
+
+    <iframe name="closeSink" style="display:none" hidden tabindex="-1" aria-hidden="true" title=""></iframe>
+
+    <form id="closeForm" method="post"
+          asp-page="/ChatterBox" asp-page-handler="Close"
+          target="closeSink" class="d-none" asp-antiforgery="true">
+    </form>
+</section>
